@@ -18,7 +18,7 @@ It opens as a deathbed speech — "Last words" — then spends that gravity on t
 python3 main.py
 ```
 
-This validates the line (single line, non-empty, at most 159 characters, no wrapping quotes), writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), and prints the line with its character count.
+This validates the line (single line, non-empty, at most 159 characters, no leading/trailing whitespace, no wrapping quotes), writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`), and prints the line with its character count.
 
 To run the tests:
 
